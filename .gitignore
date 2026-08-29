@@ -1,0 +1,28 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+.venv/
+venv/
+
+# Experiment outputs
+results/
+*.log
+*.out
+slurm-*.out
+
+# HuggingFace / vLLM caches
+.cache/
+*.safetensors
+
+# OS
+.DS_Store
+
+# IDE
+.idea/
+.vscode/
+
+# Benchmark data is not redistributed here (contamination risk / gated access).
+# Download the datasets from their official sources — see the Data section of the README.
+egps/data/GPQA.jsonl
+egps/data/HumanEval.jsonl

@@ -1,0 +1,18 @@
+# EGPS — Python 3.10
+#
+# mh_vllm/ subclasses vLLM internals (sampler, scheduler, worker, output types),
+# so the vLLM version is pinned: other versions change these APIs and will break.
+vllm==0.11.0
+
+transformers>=4.43
+torch>=2.4
+numpy
+pandas
+tqdm
+
+# answer normalisation / grading (MATH500)
+sympy
+pylatexenc
+
+# pass@k 曲线绘制 (passk_*.py)
+matplotlib
